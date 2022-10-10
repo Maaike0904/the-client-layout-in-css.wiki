@@ -1,3 +1,13 @@
+Deze deeltaak hoort bij de gedragscriterium:
+
+Methodisch Handelen: Je past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
+Deze opdracht is done als:
+
+ De 9 basis layouts en/of 9 advanced layouts zijn geïmplementeerd;
+ Alle breakdown schetsen voor de layouts in je wiki zijn opgenomen;
+ Bij elke schets staat een korte uitleg hoe je code werkt.
+ Al je werk te bekijken is via GitHub pages;
+
 <img width="494" alt="Schermafbeelding 2022-10-03 om 12 06 32" src="https://user-images.githubusercontent.com/112861144/194090236-c8ee521b-e454-4398-83b7-abd1448c5191.png">
 
 <img width="643" alt="Schermafbeelding 2022-10-03 om 12 08 31" src="https://user-images.githubusercontent.com/112861144/194090806-35064d4b-96ba-4eae-88cd-9c90ceb6ee12.png">
