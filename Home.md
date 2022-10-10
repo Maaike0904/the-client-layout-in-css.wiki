@@ -67,13 +67,13 @@ Voor mijn eerste layout had ik 2 kolommen nodig, en 3 rijen. De navigatie-bar en
 
 :point_right: _**Layout 2**_
 Bij mijn tweede layout heb ik gebruik gemaakt van 1 kolom en 4 rijen. Met de volgorde; header>navigatie>main>footer
-  grid-template-columns: 1fr;
-  grid-template-rows: 1.5fr 1fr 6fr 1fr;
-  grid-template-areas:
-     "header"
-     "navigatie"
-     "main"
-     "footer";
+  <br>grid-template-columns: 1fr;
+  <br>grid-template-rows: 1.5fr 1fr 6fr 1fr;
+  <br>grid-template-areas:
+    <br> "header"
+    <br> "navigatie"
+    <br> "main"
+    <br> "footer";
 
 :point_right: _**Layout 3**_
 
