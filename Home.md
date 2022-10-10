@@ -14,7 +14,7 @@ Ik heb tussen alle lay-outs groene lijnen geplaatst. Deze heb ik groen gemaakt, 
 
 Bij alle layouts is de style hetzelfde:
 <style>
-      body {
+     <br> body {
        <br> max-width: 40em;
         <br> margin: 0 auto;
         <br> padding: 1em;
@@ -27,20 +27,20 @@ Bij alle layouts is de style hetzelfde:
          <br> "navigatie"
          <br> "main"
          <br> "footer";
-      }
-      header {
-        grid-area: header;
-      }
-      nav {
-        grid-area: navigatie;
-      }
-      main {
-        grid-area: main;
-      }
-      footer {
-        grid-area: footer;
-      }
-    </style>
+     <br> }
+     <br> header {
+        <br>grid-area: header;
+      <br>}
+      <br>nav {
+        <br>grid-area: navigatie;
+      <br>}
+      <br>main {
+        <br>grid-area: main;
+      <br>}
+      <br>footer {
+        <br>grid-area: footer;
+      <br>}
+    <br></style>
 
 De header heeft dus de naam "header" gekregen,
 de nav heeft de naam "navigatie" gekregen,
