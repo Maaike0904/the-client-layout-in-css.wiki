@@ -56,12 +56,12 @@ Deze nieuwe namen die je hebt bedacht kun je dus bij je grid-template-areas gebr
 :point_right: _**Layout 1**_ 
 Voor mijn eerste layout had ik 2 kolommen nodig, en 3 rijen. De navigatie-bar en de main moesten wat hoger zijn, dus daar heb ik 2fr en 4 fr van gemaakt. Dit werkte goed, en gaf de layout die ik wilde.
 
-  grid-template-columns: 1fr 2fr;
-  grid-template-rows: 1fr 4fr 0.5fr;
-  grid-template-areas:
-     "header header"
-     "navigatie main"
-     "footer footer";
+  <br>grid-template-columns: 1fr 2fr;
+  <br>grid-template-rows: 1fr 4fr 0.5fr;
+  <br>grid-template-areas:
+    <br> "header header"
+    <br> "navigatie main"
+    <br> "footer footer";
 
 <img width="643" alt="Schermafbeelding 2022-10-03 om 12 08 31" src="https://user-images.githubusercontent.com/112861144/194857493-7a7b9ea4-51e3-4363-ac3b-e0be8e09b4de.png">
 
