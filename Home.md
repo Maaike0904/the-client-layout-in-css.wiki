@@ -15,18 +15,18 @@ Ik heb tussen alle lay-outs groene lijnen geplaatst. Deze heb ik groen gemaakt, 
 Bij alle layouts is de style hetzelfde:
 <style>
       body {
-        max-width: 40em;
-        margin: 0 auto;
-        padding: 1em;
-        gap: 0.5em;
-        display: grid;
-        grid-template-columns: 1fr;
-        grid-template-rows: 1.5fr 1fr 6fr 1fr;
-        grid-template-areas:
-          "header"
-          "navigatie"
-          "main"
-          "footer";
+       <br> max-width: 40em;
+        <br> margin: 0 auto;
+        <br> padding: 1em;
+        <br> gap: 0.5em;
+        <br> display: grid;
+        <br> grid-template-columns: 1fr;
+        <br> grid-template-rows: 1.5fr 1fr 6fr 1fr;
+        <br> grid-template-areas:
+         <br> "header"
+         <br> "navigatie"
+         <br> "main"
+         <br> "footer";
       }
       header {
         grid-area: header;
