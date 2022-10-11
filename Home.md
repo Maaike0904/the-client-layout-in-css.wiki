@@ -78,37 +78,85 @@ Bij mijn tweede layout heb ik gebruik gemaakt van 1 kolom en 4 rijen. Met de vol
 <img width="607" alt="Schermafbeelding 2022-10-03 om 12 18 40" src="https://user-images.githubusercontent.com/112861144/194860867-dfac3e4f-6c98-4b55-9182-1d141ab9e53f.png">
 
 :point_right: _**Layout 3**_
-
+Bij mijn derde layout heb ik gebruik gemaakt van 2 kolommen en 3 rijen. 
+  <br>grid-template-columns: 1fr 1fr;
+  <br>grid-template-rows: 4fr 1fr 1fr;
+  <br>grid-template-areas:
+    <br> "main main"
+    <br> "footer footer"
+    <br> "header nav"
 
 <img width="591" alt="Schermafbeelding 2022-10-03 om 12 22 42" src="https://user-images.githubusercontent.com/112861144/194860899-0c4ffc5e-a97a-4d1d-9e1c-db9ffc06d8a7.png">
 
 :point_right: _**Layout 4**_
-
+Bij mijn vierde layout heb ik gebruik gemaakt van 2 kolommen en 2 rijen. 
+  <br>grid-template-columns: 4fr 1fr;
+  <br>grid-template-rows: 1fr 1fr;
+  <br>grid-template-areas:
+    <br> "main header"
+    <br> "footer nav"
 
 <img width="593" alt="Schermafbeelding 2022-10-03 om 12 26 20" src="https://user-images.githubusercontent.com/112861144/194860923-7a1e637e-25ce-437f-bf2b-8313b6d902f5.png">
 
 :point_right: _**Layout 5**_
+Bij mijn vijfde layout heb ik gebruik gemaakt van 2 kolommen en 3 rijen.  Ik heb met de groottes van de waardes gespeeld zodat de vormen overeenkomen met het voorbeeld.
+  <br>grid-template-columns: 1fr 1fr;
+  <br>grid-template-rows: 1fr 4fr 0.5fr;
+  <br>grid-template-areas:
+    <br> "header header"
+    <br> "main nav"
+    <br> "main footer"
 
 <img width="593" alt="Schermafbeelding 2022-10-03 om 12 34 35" src="https://user-images.githubusercontent.com/112861144/194860943-cc8e28d9-2171-4573-b2ab-825ccac0a367.png">
 
 :point_right: _**Layout 6**_
-
+Bij mijn zesde layout heb ik gebruik gemaakt van 3 kolommen en 2 rijen. 
+  <br>grid-template-columns: 1fr 3fr 1fr;
+  <br>grid-template-rows: 0.5fr 2fr;
+  <br>grid-template-areas:
+    <br> "header header footer"
+    <br> "nav main footer"
 
 <img width="597" alt="Schermafbeelding 2022-10-03 om 12 38 11" src="https://user-images.githubusercontent.com/112861144/194860978-ba605892-b60b-45a7-bf29-b49c08e4eb01.png">
 
 :point_right: _**Layout 7**_
-
+Bij mijn zevende layout heb ik gebruik gemaakt van 2 kolommen en 3 rijen. 
+  <br>grid-template-columns: 0.5fr 1fr;
+  <br>grid-template-rows: 1fr 4fr 0.5fr;
+  <br>grid-template-areas:
+    <br> "nav header"
+    <br> "nav main"
+    <br> "nav footer"
 
 <img width="593" alt="Schermafbeelding 2022-10-03 om 12 40 56" src="https://user-images.githubusercontent.com/112861144/194861009-b8ab1360-c840-45b0-8a73-0abcca6b69b3.png">
 
 :point_right: _**Layout 8**_
-
+Bij mijn achtste layout heb ik gebruik gemaakt van 3 kolommen en 2 rijen. 
+  <br>grid-template-columns: 1fr 1fr 1fr;
+  <br>grid-template-rows: 0.4fr 1fr;
+  <br>grid-template-areas:
+    <br> "header header header"
+    <br> "nav main footer"
 
 <img width="588" alt="Schermafbeelding 2022-10-03 om 12 46 00" src="https://user-images.githubusercontent.com/112861144/194861023-7e5a9b46-7189-4bc9-bffc-ec9f5348b608.png">
 
 :point_right: _**Layout 9**_
-
+Bij mijn negende layout heb ik gebruik gemaakt van 2 kolommen en 3 rijen. 
+  <br>grid-template-columns: 0.25fr 1fr;
+  <br>grid-template-rows: 1fr 2.75fr 1fr;
+  <br>grid-template-areas:
+    <br> "header nav"
+    <br> "main main"
+    <br> "footer footer"
 
 <img width="596" alt="Schermafbeelding 2022-10-03 om 12 51 47" src="https://user-images.githubusercontent.com/112861144/194861049-be803276-ab5c-4e3d-a4d6-f76c4170ad11.png">
 
 :point_right: _**Advanced Layout 1**_
+Bij mijn negende layout heb ik gebruik gemaakt van 3 kolommen en 4 rijen. 
+  <br>grid-template-columns: 0.25fr 1fr;
+  <br>grid-template-rows: 1fr 2.75fr 1fr;
+  <br>grid-template-areas:
+    <br>  ". header header"
+    <br>  "nav nav ."
+    <br>  ". main main"
+    <br>  ". footer footer";
