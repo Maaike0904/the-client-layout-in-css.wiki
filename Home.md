@@ -2,6 +2,8 @@
 
 Ik heb tussen alle lay-outs groene lijnen geplaatst. Deze heb ik groen gemaakt, zodat ze goed te onderscheiden zijn van de andere kleurvlakken. Door deze lijnen te trekken krijg je een goed beeld van de hoeveelheid columns en rows. Bij deze opdracht stond er al en inline style. Voor de volgende keer zou ik zelf deze style in een apart css bestand zetten, zodat alle style-elementen bij elkaar blijven.
 
+<img width="590" alt="Schermafbeelding 2022-10-10 om 13 28 26" src="https://user-images.githubusercontent.com/112861144/194856267-475b6ad5-5835-4720-aad8-44ac202920d0.png">
+
 Bij alle layouts is de style hetzelfde:
 <style>
      <br> body {
@@ -38,8 +40,6 @@ de main heeft de naam "main" gekregen en
 de footer heeft de naam "footer" gekregen. 
 
 Deze nieuwe namen die je hebt bedacht kun je dus bij je grid-template-areas gebruiken.
-
-<img width="590" alt="Schermafbeelding 2022-10-10 om 13 28 26" src="https://user-images.githubusercontent.com/112861144/194856267-475b6ad5-5835-4720-aad8-44ac202920d0.png">
 
 <img width="494" alt="Schermafbeelding 2022-10-03 om 12 06 32" src="https://user-images.githubusercontent.com/112861144/194856864-2edf19fb-0945-467f-958a-69ba69e44b59.png">
 
