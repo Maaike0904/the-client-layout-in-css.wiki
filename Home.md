@@ -1,6 +1,3 @@
-Deze deeltaak hoort bij de gedragscriterium:
-
-Methodisch Handelen: Je past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
 Deze opdracht is done als:
 
  De 9 basis layouts en/of 9 advanced layouts zijn geïmplementeerd;
@@ -55,7 +52,6 @@ Deze nieuwe namen die je hebt bedacht kun je dus bij je grid-template-areas gebr
 
 :point_right: _**Layout 1**_ 
 Voor mijn eerste layout had ik 2 kolommen nodig, en 3 rijen. De navigatie-bar en de main moesten wat hoger zijn, dus daar heb ik 2fr en 4 fr van gemaakt. Dit werkte goed, en gaf de layout die ik wilde.
-
   <br>grid-template-columns: 1fr 2fr;
   <br>grid-template-rows: 1fr 4fr 0.5fr;
   <br>grid-template-areas:
