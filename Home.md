@@ -1,11 +1,4 @@
-Deze opdracht is done als:
-
- De 9 basis layouts en/of 9 advanced layouts zijn geïmplementeerd;
- Alle breakdown schetsen voor de layouts in je wiki zijn opgenomen;
- Bij elke schets staat een korte uitleg hoe je code werkt.
- Al je werk te bekijken is via GitHub pages;
-
-Check alle layouts hier: ✨ http://check.student.fdnd.nl/ ✨ 
+# CSS Layout grids
 
 Ik heb tussen alle lay-outs groene lijnen geplaatst. Deze heb ik groen gemaakt, zodat ze goed te onderscheiden zijn van de andere kleurvlakken. Door deze lijnen te trekken krijg je een goed beeld van de hoeveelheid columns en rows. Bij deze opdracht stond er al en inline style. Voor de volgende keer zou ik zelf deze style in een apart css bestand zetten, zodat alle style-elementen bij elkaar blijven.
 
@@ -156,3 +149,5 @@ Bij mijn negende layout heb ik gebruik gemaakt van 3 kolommen en 4 rijen.
     <br>  "nav nav ."
     <br>  ". main main"
     <br>  ". footer footer";
+
+Check alle layouts hier: ✨ http://check.student.fdnd.nl/ ✨ 
